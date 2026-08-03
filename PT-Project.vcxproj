@@ -1,0 +1,270 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|Win32">
+      <Configuration>Debug</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|Win32">
+      <Configuration>Release</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectName>PT Project</ProjectName>
+    <ProjectGuid>{1AC3DDD7-FDDE-487E-A2A4-52A8FCF7BDB9}</ProjectGuid>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <PlatformToolset>v143</PlatformToolset>
+    <UseOfMfc>false</UseOfMfc>
+    <CharacterSet>MultiByte</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <ImportGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+    <Import Project="$(VCTargetsPath)Microsoft.CPP.UpgradeFromVC60.props" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>11.0.50727.1</_ProjectFileVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <OutDir>.\Release\</OutDir>
+    <IntDir>.\Release\</IntDir>
+    <LinkIncremental>false</LinkIncremental>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <OutDir>.\Debug\</OutDir>
+    <IntDir>.\Debug\</IntDir>
+    <LinkIncremental>true</LinkIncremental>
+    <TargetName>$(ProjectName)</TargetName>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">
+    <Midl>
+      <TypeLibraryName>.\Release/graphics_prj.tlb</TypeLibraryName>
+      <HeaderFileName />
+    </Midl>
+    <ClCompile>
+      <Optimization>MaxSpeed</Optimization>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <PreprocessorDefinitions>WIN32;NDEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <StringPooling>true</StringPooling>
+      <RuntimeLibrary>MultiThreaded</RuntimeLibrary>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <PrecompiledHeaderOutputFile>.\Release/graphics_prj.pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Release/</AssemblerListingLocation>
+      <ObjectFileName>.\Release/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Release/</ProgramDataBaseFileName>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <AdditionalIncludeDirectories>$(ProjectDir);Actions\inc;Actions\PlayerActions\inc;Actions\DesignerActions\inc;Application\inc;Commands\inc;GUI\inc;Grid\inc;GameObjects\inc;Players\inc;CMUgraphicsLib\inc;CMUgraphicsLib\jpeg\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>NDEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>.\Release/graphics_prj.exe</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <ProgramDatabaseFile>.\Release/graphics_prj.pdb</ProgramDatabaseFile>
+      <SubSystem>Console</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Release/graphics_prj.bsc</OutputFile>
+    </Bscmake>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">
+    <Midl>
+      <TypeLibraryName>.\Debug/graphics_prj.tlb</TypeLibraryName>
+      <HeaderFileName />
+    </Midl>
+    <ClCompile>
+      <Optimization>Disabled</Optimization>
+      <PreprocessorDefinitions>WIN32;_DEBUG;_CONSOLE;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <MinimalRebuild>true</MinimalRebuild>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <RuntimeLibrary>MultiThreadedDebug</RuntimeLibrary>
+      <PrecompiledHeaderOutputFile>.\Debug/$(TargetName).pch</PrecompiledHeaderOutputFile>
+      <AssemblerListingLocation>.\Debug/</AssemblerListingLocation>
+      <ObjectFileName>.\Debug/</ObjectFileName>
+      <ProgramDataBaseFileName>.\Debug/</ProgramDataBaseFileName>
+      <BrowseInformation>true</BrowseInformation>
+      <WarningLevel>Level3</WarningLevel>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <DebugInformationFormat>EditAndContinue</DebugInformationFormat>
+      <AdditionalIncludeDirectories>$(ProjectDir);Actions\inc;Actions\PlayerActions\inc;Actions\DesignerActions\inc;Application\inc;Commands\inc;GUI\inc;Grid\inc;GameObjects\inc;Players\inc;CMUgraphicsLib\inc;CMUgraphicsLib\jpeg\inc;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>_DEBUG;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <Culture>0x0409</Culture>
+    </ResourceCompile>
+    <Link>
+      <AdditionalDependencies>odbc32.lib;odbccp32.lib;winmm.lib;%(AdditionalDependencies)</AdditionalDependencies>
+      <OutputFile>.\Debug/$(TargetName).exe</OutputFile>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <ProgramDatabaseFile>.\Debug/$(TargetName).pdb</ProgramDatabaseFile>
+      <SubSystem>Console</SubSystem>
+      <TargetMachine>MachineX86</TargetMachine>
+    </Link>
+    <Bscmake>
+      <SuppressStartupBanner>true</SuppressStartupBanner>
+      <OutputFile>.\Debug/$(TargetName).bsc</OutputFile>
+    </Bscmake>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClCompile Include="Actions/src/Action.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddAntennaAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddBeltAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddDangerZoneAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddFlagAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddRotatingGearAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddWaterPitAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/AddWorkshopAction.cpp" />
+    <ClCompile Include="GameObjects/src/Antenna.cpp" />
+    <ClCompile Include="Application/src/ApplicationManager.cpp" />
+    <ClCompile Include="GameObjects/src/Belt.cpp" />
+    <ClCompile Include="Grid/src/Cell.cpp" />
+    <ClCompile Include="GUI/src/CellPosition.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/auxil.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/CMUgraphics.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/colors.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/image.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/jpegload.c" />
+    <ClCompile Include="CMUgraphicsLib/src/keyqueue.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/mousequeue.cpp" />
+    <ClCompile Include="CMUgraphicsLib/src/windowinput.cpp" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jcomapi.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jcparam.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdapimin.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdapistd.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdatasrc.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdcoefct.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdcolor.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jddctmgr.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdhuff.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdinput.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmainct.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmarker.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmaster.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmerge.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdphuff.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdpostct.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdsample.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdtrans.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jerror.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctflt.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctfst.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctint.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctred.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jmemmgr.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jmemnobs.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jquant1.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jquant2.c" />
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jutils.c" />
+    <ClCompile Include="Commands/src/CommandsBar.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/CopyObjectAction.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/CutObjectAction.cpp" />
+    <ClCompile Include="GameObjects/src/DangerZone.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/DeleteGameObject.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/ExecuteCommandsAction.cpp" />
+    <ClCompile Include="GameObjects/src/Flag.cpp" />
+    <ClCompile Include="GameObjects/src/GameObject.cpp" />
+    <ClCompile Include="Grid/src/Grid.cpp" />
+    <ClCompile Include="GUI/src/Input.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/LoadGridAction.cpp" />
+    <ClCompile Include="GUI/src/Output.cpp" />
+    <ClCompile Include="Application/src/Main.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/PasteObjectAction.cpp" />
+    <ClCompile Include="Players/src/Player.cpp" />
+    <ClCompile Include="Actions/PlayerActions/src/RebootAndRepairAction.cpp" />
+    <ClCompile Include="GameObjects/src/RotatingGear.cpp" />
+    <ClCompile Include="Actions/DesignerActions/src/SaveGridAction.cpp" />
+    <ClCompile Include="Actions/PlayerActions/src/SelectCommandAction.cpp" />
+    <ClCompile Include="Commands/src/SelectedCommands.cpp" />
+    <ClCompile Include="Actions/PlayerActions/src/UseHackDeviceAction.cpp" />
+    <ClCompile Include="Actions/PlayerActions/src/UseToolKitAction.cpp" />
+    <ClCompile Include="GameObjects/src/WaterPit.cpp" />
+    <ClCompile Include="GameObjects/src/Workshop.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Actions/inc/Action.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddAntennaAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddBeltAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddDangerZoneAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddFlagAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddRotatingGearAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddWaterPitAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/AddWorkshopAction.h" />
+    <ClInclude Include="GameObjects/inc/Antenna.h" />
+    <ClInclude Include="Application/inc/ApplicationManager.h" />
+    <ClInclude Include="GameObjects/inc/Belt.h" />
+    <ClInclude Include="Grid/inc/Cell.h" />
+    <ClInclude Include="GUI/inc/CellPosition.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/auxil.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/CMUgraphics.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/colors.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/error.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/image.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/jpegload.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/keyqueue.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/mousequeue.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/version.h" />
+    <ClInclude Include="CMUgraphicsLib/inc/windowinput.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jconfig.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jdct.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jdhuff.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jerror.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jinclude.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jmemsys.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jmorecfg.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jpegint.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jpeglib.h" />
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jversion.h" />
+    <ClInclude Include="Commands/inc/CommandsBar.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/CopyObjectAction.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/CutObjectAction.h" />
+    <ClInclude Include="GameObjects/inc/DangerZone.h" />
+    <ClInclude Include="Application/inc/DEFS.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/DeleteGameObject.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/ExecuteCommandsAction.h" />
+    <ClInclude Include="GameObjects/inc/Flag.h" />
+    <ClInclude Include="GameObjects/inc/GameObject.h" />
+    <ClInclude Include="Grid/inc/Grid.h" />
+    <ClInclude Include="GUI/inc/Input.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/LoadGridAction.h" />
+    <ClInclude Include="GUI/inc/Output.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/PasteObjectAction.h" />
+    <ClInclude Include="Players/inc/Player.h" />
+    <ClInclude Include="Actions/PlayerActions/inc/RebootAndRepairAction.h" />
+    <ClInclude Include="GameObjects/inc/RotatingGear.h" />
+    <ClInclude Include="Actions/DesignerActions/inc/SaveGridAction.h" />
+    <ClInclude Include="Actions/PlayerActions/inc/SelectCommandAction.h" />
+    <ClInclude Include="Commands/inc/SelectedCommands.h" />
+    <ClInclude Include="GUI/inc/UI_Info.h" />
+    <ClInclude Include="Actions/PlayerActions/inc/UseHackDeviceAction.h" />
+    <ClInclude Include="Actions/PlayerActions/inc/UseToolKitAction.h" />
+    <ClInclude Include="GameObjects/inc/WaterPit.h" />
+    <ClInclude Include="GameObjects/inc/Workshop.h" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

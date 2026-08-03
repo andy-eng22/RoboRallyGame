@@ -1,0 +1,435 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="CMUgraphicsLib">
+      <UniqueIdentifier>{b6ef5278-5399-4c20-8631-3a47fa20276d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="CMUgraphicsLib\JPEG">
+      <UniqueIdentifier>{74881736-22be-4b44-90b6-09a29eb1aa85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Actions">
+      <UniqueIdentifier>{72a541cf-9f7b-454d-9d2c-6ba376f60ef7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Grid">
+      <UniqueIdentifier>{0812da86-d7b1-4314-a6f2-b14accc8e412}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GameObjects">
+      <UniqueIdentifier>{c61abd84-e3da-41ae-a86c-6d797be2f1dc}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Actions\DesignerActions">
+      <UniqueIdentifier>{2e5a6926-786c-4035-854f-806c291eb4a1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Actions\PlayerActions">
+      <UniqueIdentifier>{d7cbf84d-c37e-4825-a978-f2eca3efd726}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="GUI">
+      <UniqueIdentifier>{03fd4e0d-92e0-4271-bb9b-d6e9f21ec35f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Commands">
+      <UniqueIdentifier>{cbea3059-ced6-4005-8ae8-e6ff967d0bc6}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Application">
+      <UniqueIdentifier>{00edee6d-09c6-41dc-9411-2fe37dad3b78}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Players">
+      <UniqueIdentifier>{993adb1b-e6f5-4951-a441-ab84b1ccd65b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="CMUgraphicsLib/src/auxil.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/CMUgraphics.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/image.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/jpegload.c">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/keyqueue.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/mousequeue.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/windowinput.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jcomapi.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jcparam.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdapimin.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdapistd.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdatasrc.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdcoefct.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdcolor.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jddctmgr.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdhuff.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdinput.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmainct.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmarker.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmaster.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdmerge.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdphuff.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdpostct.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdsample.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jdtrans.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jerror.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctflt.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctfst.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctint.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jidctred.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jmemmgr.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jmemnobs.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jquant1.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jquant2.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/jpeg/src/jutils.c">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClCompile>
+    <ClCompile Include="CMUgraphicsLib/src/colors.cpp">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClCompile>
+    <ClCompile Include="Application/src/ApplicationManager.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/src/Action.cpp">
+      <Filter>Actions</Filter>
+    </ClCompile>
+    <ClCompile Include="Grid/src/Grid.cpp">
+      <Filter>Grid</Filter>
+    </ClCompile>
+    <ClCompile Include="Grid/src/Cell.cpp">
+      <Filter>Grid</Filter>
+    </ClCompile>
+    <ClCompile Include="GUI/src/CellPosition.cpp">
+      <Filter>GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="GUI/src/Input.cpp">
+      <Filter>GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="GUI/src/Output.cpp">
+      <Filter>GUI</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/Flag.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/RotatingGear.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/Belt.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/WaterPit.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/DangerZone.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/Workshop.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/Antenna.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands/src/SelectedCommands.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="Players/src/Player.cpp">
+      <Filter>Players</Filter>
+    </ClCompile>
+    <ClCompile Include="Commands/src/CommandsBar.cpp">
+      <Filter>Commands</Filter>
+    </ClCompile>
+    <ClCompile Include="GameObjects/src/GameObject.cpp">
+      <Filter>GameObjects</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddAntennaAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddBeltAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddDangerZoneAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddFlagAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddRotatingGearAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddWaterPitAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/AddWorkshopAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/CopyObjectAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/CutObjectAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/DeleteGameObject.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/LoadGridAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/PasteObjectAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/SaveGridAction.cpp">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/DesignerActions/src/ExecuteCommandsAction.cpp">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/PlayerActions/src/RebootAndRepairAction.cpp">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/PlayerActions/src/SelectCommandAction.cpp">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/PlayerActions/src/UseHackDeviceAction.cpp">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Actions/PlayerActions/src/UseToolKitAction.cpp">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClCompile>
+    <ClCompile Include="Application/src/Main.cpp">
+      <Filter>Application</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="CMUgraphicsLib/inc/auxil.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/CMUgraphics.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/colors.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/error.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/image.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/jpegload.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/keyqueue.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/mousequeue.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/version.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/inc/windowinput.h">
+      <Filter>CMUgraphicsLib</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jconfig.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jdct.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jdhuff.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jerror.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jinclude.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jmemsys.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jmorecfg.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jpegint.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jpeglib.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="CMUgraphicsLib/jpeg/inc/jversion.h">
+      <Filter>CMUgraphicsLib\JPEG</Filter>
+    </ClInclude>
+    <ClInclude Include="Application/inc/ApplicationManager.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/inc/Action.h">
+      <Filter>Actions</Filter>
+    </ClInclude>
+    <ClInclude Include="Grid/inc/Grid.h">
+      <Filter>Grid</Filter>
+    </ClInclude>
+    <ClInclude Include="GUI/inc/CellPosition.h">
+      <Filter>GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="GUI/inc/Input.h">
+      <Filter>GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="GUI/inc/Output.h">
+      <Filter>GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="GUI/inc/UI_Info.h">
+      <Filter>GUI</Filter>
+    </ClInclude>
+    <ClInclude Include="Grid/inc/Cell.h">
+      <Filter>Grid</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/Flag.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/RotatingGear.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/Belt.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/WaterPit.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/DangerZone.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/Workshop.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/Antenna.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands/inc/SelectedCommands.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="Players/inc/Player.h">
+      <Filter>Players</Filter>
+    </ClInclude>
+    <ClInclude Include="Commands/inc/CommandsBar.h">
+      <Filter>Commands</Filter>
+    </ClInclude>
+    <ClInclude Include="GameObjects/inc/GameObject.h">
+      <Filter>GameObjects</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddAntennaAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddBeltAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddDangerZoneAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddFlagAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddRotatingGearAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddWaterPitAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/AddWorkshopAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/CopyObjectAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/CutObjectAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/DeleteGameObject.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/LoadGridAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/PasteObjectAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/SaveGridAction.h">
+      <Filter>Actions\DesignerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/DesignerActions/inc/ExecuteCommandsAction.h">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/PlayerActions/inc/RebootAndRepairAction.h">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/PlayerActions/inc/SelectCommandAction.h">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/PlayerActions/inc/UseHackDeviceAction.h">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Actions/PlayerActions/inc/UseToolKitAction.h">
+      <Filter>Actions\PlayerActions</Filter>
+    </ClInclude>
+    <ClInclude Include="Application/inc/DEFS.h">
+      <Filter>Application</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
