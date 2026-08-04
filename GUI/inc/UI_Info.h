@@ -1,7 +1,7 @@
 #ifndef UI_INFO_H
 #define UI_INFO_H
 
-#include "CMUgraphicsLib/CMUgraphics.h"
+#include "CMUgraphics.h"
 
 // User Interface information file.
 // This file contains info that is needed by Input and Output classes to

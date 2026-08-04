@@ -82,4 +82,8 @@ for f in jconfig jdct jinclude jmemsys jmorecfg jpegint jpeglib jversion; do
     replace "CMUgraphicsLib\\jpeg\\$f.h" "CMUgraphicsLib/jpeg/inc/$f.h"
 done
 
+for f in jconfig jdct jinclude jmemsys jmorecfg jpegint jpeglib jversion; do
+    replace "jpeg/$f.h" "CMUgraphicsLib/jpeg/inc/$f.h"
+done
+
 echo "vcxproj + filters paths updated."

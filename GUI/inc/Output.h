@@ -3,7 +3,7 @@
 
 #include "DEFS.h"
 #include "UI_Info.h" 
-#include "CMUgraphicsLib/CMUgraphics.h"
+#include "CMUgraphics.h"
 #include "CellPosition.h"
 
 #define IMAGE_IN_CELL_WIDTH		(const int)(UI.CellWidth / 1.5)

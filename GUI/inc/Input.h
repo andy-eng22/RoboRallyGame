@@ -3,7 +3,7 @@
 
 #include "DEFS.h"
 #include "UI_Info.h" 
-#include "CMUgraphicsLib/CMUgraphics.h"
+#include "CMUgraphics.h"
 #include "CellPosition.h"
 
 // forward declarations (their includes are in the cpp)
