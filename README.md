@@ -5,7 +5,7 @@
 #### Using Makefile Build Files:
   - Running the Makefile "all" rule puts all the output/object files in the "build" directory, with the executable being "build/out/app.exe"
   - The Makefile-created executable is not very dependable in running time errors due to the lack of debugging and dynamic allocation provided utilities/dependencies that Visual Studio uses don't exist
-##### Using Visual Studio Run Option:
+#### Using Visual Studio Run Option:
   - Running the program through Visual Studio by opening the "PT-Project.sln" solution, and all its building output/object files are in the "DEBUG" directory
   - More dependable and smooth-running executable as long as run by the run button in the VS GUI
 
