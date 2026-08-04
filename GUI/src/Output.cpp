@@ -66,7 +66,7 @@ Output::Output()
 
 	// Commands X and Y Coordinates
 	UI.SpaceBetweenCommandsSlots = 10;
-	UI.AvailableCommandsXOffset = (UI.CommandItemWidth + UI.SpaceBetweenCommandsSlots) * 6;
+	UI.AvailableCommandsXOffset = 5 + (UI.CommandItemWidth + UI.SpaceBetweenCommandsSlots) * 6;
 
 
 	// Colors of the 2 Players
@@ -392,7 +392,7 @@ void Output::DrawSavedCommands(Command savedCommands[], int savedCommandsCount, 
 	int spaceBetweenSlots = 10;
 	for (int i = 0; i < savedCommandsCount; ++i)
 	{
-		int x = i * (UI.CommandItemWidth + spaceBetweenSlots);
+		int x = (i+0.5) * (UI.CommandItemWidth + spaceBetweenSlots);
 		int y = UI.height - UI.StatusBarHeight - UI.CommandsBarHeight;
 		pWind->DrawImage(CommandItemImages[savedCommands[i]], x, y, UI.CommandItemWidth, UI.CommandsBarHeight);
 	}

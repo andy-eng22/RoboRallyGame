@@ -4,14 +4,14 @@
 #include "Input.h"
 #include "DEFS.h"
 
-#define MaxSelectedCommands 5
+#define MaxSelectedCommands 4
 
 class SelectedCommands
 {
 	// Always add action parameters as private data members
 
 	int selectedCommandsCount;
-	Command selectedCommands[MaxSelectedCommands + 1]; // 1- The position of the flag
+	Command selectedCommands[MaxSelectedCommands + 1];
 	int commandsIndecies[MaxSelectedCommands + 1];
 public:
 
